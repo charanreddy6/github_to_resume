@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# PDF temp files
+*.pdf
